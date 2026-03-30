@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blazor PRO — 3 Oylik To'liq Dastur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="blazor.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo"><span class="logo-bracket">[</span>&nbsp;Blazor PRO Curriculum&nbsp;<span class="logo-bracket">]</span></div>
+  <div class="header-right">
+    <div class="header-stat">Davomiyligi: <span>3 oy</span></div>
+    <div class="header-stat">Jami: <span>120 soat</span></div>
+    <div class="header-stat">Daraja: <span>PRO</span></div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-eyebrow">Faqat Blazor — Hech narsa qolmaydi</div>
+  <h1>Blazor <span class="accent">Professional</span><br><span class="dim">3 Oylik To'liq Dastur</span></h1>
+  <p class="hero-desc">Component lifecycle'dan Blazor United render modes, JS Interop, Auth, SignalR, WASM AOT, Blazor Hybrid (MAUI) va production deploy gacha — hammasi. Kuniga 2 soat × 5 kun × 12 hafta.</p>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-num">3</div><div class="hstat-label">Oy</div></div>
+    <div class="hstat"><div class="hstat-num">12</div><div class="hstat-num"></div><div class="hstat-label">Hafta</div></div>
+    <div class="hstat"><div class="hstat-num">60</div><div class="hstat-label">Kun</div></div>
+    <div class="hstat"><div class="hstat-num">120</div><div class="hstat-label">Soat</div></div>
+    <div class="hstat"><div class="hstat-num">40<sup>+</sup></div><div class="hstat-label">Mavzu</div></div>
+  </div>
+</div>
+
+<nav class="phase-nav">
+  <a class="pnav-item active" href="#m1" style="--pc:var(--c1);--pc-bg:var(--c1b)">
+    <span class="pnav-num" style="--pc:var(--c1);--pc-bg:var(--c1b)">OY 1</span>Foundation
+  </a>
+  <a class="pnav-item" href="#m2" style="--pc:var(--c2);--pc-bg:var(--c2b)">
+    <span class="pnav-num" style="--pc:var(--c2);--pc-bg:var(--c2b)">OY 2</span>State, Interop, Auth
+  </a>
+  <a class="pnav-item" href="#m3" style="--pc:var(--c3);--pc-bg:var(--c3b)">
+    <span class="pnav-num" style="--pc:var(--c3);--pc-bg:var(--c3b)">OY 3</span>Advanced & Deploy
+  </a>
+</nav>
+
+<div class="content">
+
+<div class="top-legend">
+  <div class="leg"><span class="leg-dot" style="background:var(--c1)"></span>1-oy: Components, Lifecycle, Routing, Forms</div>
+  <div class="leg"><span class="leg-dot" style="background:var(--c2)"></span>2-oy: State, JS Interop, Auth, SignalR</div>
+  <div class="leg"><span class="leg-dot" style="background:var(--c3)"></span>3-oy: Blazor United, WASM, Hybrid, Deploy</div>
+  <div class="leg-right">▶ Haftani bosing — kunlik reja ochiladi</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     1-OY: FOUNDATION
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m1" style="--pc:var(--c1);--pc-bg:var(--c1b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">1-OY · HAFTA 1–4 · 40 SOAT</div>
+      <div class="phase-title">Foundation — Components, Lifecycle,<br>Routing &amp; Forms</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Blazor komponent tizimini to'liq egallash</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">Blazor Server</span>
+        <span class="chip hot">Blazor WASM</span>
+        <span class="chip hot">Razor component</span>
+        <span class="chip hot">Lifecycle hooks</span>
+        <span class="chip hot">Parameters</span>
+        <span class="chip hot">CascadingParameter</span>
+        <span class="chip hot">EventCallback</span>
+        <span class="chip hot">RenderFragment</span>
+        <span class="chip hot">@page routing</span>
+        <span class="chip hot">NavigationManager</span>
+        <span class="chip hot">EditForm</span>
+        <span class="chip hot">InputBase&lt;T&gt;</span>
+        <span class="chip hot">FluentValidation</span>
+        <span class="chip">File upload</span>
+        <span class="chip">Virtualize</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">Blazor komponent tizimini ichidan tushunish. Server va WASM farqlarini chuqur bilish. Har qanday UI ni komponentlar bilan qura olish.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Component kutubxona va to'liq forma tizimi yaratish.</div>
+    </div>
+  </div>
+
+  <!-- W1 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 1</span>
+      <div class="week-info">
+        <div class="week-title">Blazor arxitekturasi, Server vs WASM, Component asoslari</div>
+        <div class="week-sub">Hosting models, render tree, .razor fayl anatomiyasi</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 1</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor Server arxitekturasi — SignalR circuit, DOM diff</div>
+          <div class="day-tags">
+            <span class="dtag h">Blazor Server hosting model</span>
+            <span class="dtag h">SignalR circuit</span>
+            <span class="dtag h">Server-side rendering + interactivity</span>
+            <span class="dtag">RenderTree diff algorithm</span>
+            <span class="dtag">Circuit handler</span>
+            <span class="dtag warn">Network latency — UI responsiveness</span>
+            <span class="dtag">Reconnection policy</span>
+          </div>
+          <div class="day-note">📝 Browser DevTools: Network tab'da Blazor Server WebSocket trafikini kuzatish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 2</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor WASM arxitekturasi — .NET runtime in browser, startup</div>
+          <div class="day-tags">
+            <span class="dtag h">WebAssembly — binary format</span>
+            <span class="dtag h">Mono WASM runtime</span>
+            <span class="dtag h">dotnet.wasm — startup</span>
+            <span class="dtag warn">Initial load size — bundle optimization</span>
+            <span class="dtag h">Hosted vs Standalone WASM</span>
+            <span class="dtag">Thread model — single-threaded</span>
+            <span class="dtag">Browser sandbox cheklovlari</span>
+          </div>
+          <div class="day-note">📝 WASM startup vaqtini o'lchash: Lighthouse, Network waterfall</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 3</div></div>
+        <div class="day-body">
+          <div class="day-topic">.razor fayl anatomiyasi — @code, @inject, @using, directives</div>
+          <div class="day-tags">
+            <span class="dtag h">@page directive</span>
+            <span class="dtag h">@code block</span>
+            <span class="dtag h">@inject — DI</span>
+            <span class="dtag h">@using namespace</span>
+            <span class="dtag h">@inherits</span>
+            <span class="dtag">@implements</span>
+            <span class="dtag h">@attribute</span>
+            <span class="dtag">_Imports.razor — global using</span>
+            <span class="dtag">Razor vs HTML — farqi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 4</div></div>
+        <div class="day-body">
+          <div class="day-topic">Data binding — @bind, @bind:event, @bind:format, two-way</div>
+          <div class="day-tags">
+            <span class="dtag h">@bind — two-way binding</span>
+            <span class="dtag h">@bind:event="oninput"</span>
+            <span class="dtag h">@bind:format — date format</span>
+            <span class="dtag h">@bind:get / @bind:set (.NET 7)</span>
+            <span class="dtag">@bind:after</span>
+            <span class="dtag">value + @onchange — manual</span>
+            <span class="dtag warn">@bind vs value/onchange farqi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 5</div></div>
+        <div class="day-body">
+          <div class="day-topic">Event handling — @onclick, @onchange, Lambda, preventDefault</div>
+          <div class="day-tags">
+            <span class="dtag h">@onclick, @onchange, @oninput</span>
+            <span class="dtag h">@onkeydown, @onkeyup, @onkeypress</span>
+            <span class="dtag h">MouseEventArgs, KeyboardEventArgs</span>
+            <span class="dtag h">Lambda: @onclick="() => DoSomething(item)"</span>
+            <span class="dtag h">@onclick:preventDefault</span>
+            <span class="dtag">@onclick:stopPropagation</span>
+            <span class="dtag">FocusEventArgs, WheelEventArgs</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Todo app — Server va WASM da parallel, farqlarini kuzating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W2 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 2</span>
+      <div class="week-info">
+        <div class="week-title">Component Lifecycle, Parameters, CascadingParameter, RenderFragment</div>
+        <div class="week-sub">OnInitialized, OnParametersSet, ShouldRender, IDisposable</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 6</div></div>
+        <div class="day-body">
+          <div class="day-topic">Lifecycle hooks — tartib va qachon ishlatish</div>
+          <div class="day-tags">
+            <span class="dtag h">OnInitialized / OnInitializedAsync</span>
+            <span class="dtag h">OnParametersSet / OnParametersSetAsync</span>
+            <span class="dtag h">OnAfterRender / OnAfterRenderAsync</span>
+            <span class="dtag h">ShouldRender — render optimizatsiya</span>
+            <span class="dtag h">SetParametersAsync — override</span>
+            <span class="dtag">firstRender parameter</span>
+            <span class="dtag warn">OnInitializedAsync — double render Blazor Server'da</span>
+          </div>
+          <div class="day-note">📝 Console.WriteLine bilan lifecycle tartibini ko'rsatish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 7</div></div>
+        <div class="day-body">
+          <div class="day-topic">Parameters — [Parameter], [EditorRequired], kompleks tiplar</div>
+          <div class="day-tags">
+            <span class="dtag h">[Parameter] attribute</span>
+            <span class="dtag h">[EditorRequired] — majburiy parameter</span>
+            <span class="dtag h">CaptureUnmatchedValues — splatting</span>
+            <span class="dtag warn">Parameter o'zgartirish — faqat ota komponent</span>
+            <span class="dtag h">ParameterView — SetParametersAsync'da</span>
+            <span class="dtag">Kompleks object parameter</span>
+            <span class="dtag">Immutable parameters — best practice</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 8</div></div>
+        <div class="day-body">
+          <div class="day-topic">EventCallback va EventCallback&lt;T&gt; — child→parent muloqot</div>
+          <div class="day-tags">
+            <span class="dtag h">EventCallback — void</span>
+            <span class="dtag h">EventCallback&lt;T&gt; — typed</span>
+            <span class="dtag h">InvokeAsync() — async chaqirish</span>
+            <span class="dtag warn">EventCallback vs Action vs Func — farqi</span>
+            <span class="dtag">StateHasChanged — manual trigger</span>
+            <span class="dtag">Two-way binding pattern — Value + ValueChanged</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 9</div></div>
+        <div class="day-body">
+          <div class="day-topic">CascadingParameter, CascadingValue — global state uzatish</div>
+          <div class="day-tags">
+            <span class="dtag h">CascadingValue — wrap</span>
+            <span class="dtag h">[CascadingParameter] — qabul qilish</span>
+            <span class="dtag">IsFixed=true — performance</span>
+            <span class="dtag h">Named cascading values</span>
+            <span class="dtag">Theme cascading pattern</span>
+            <span class="dtag warn">Ortiqcha CascadingValue — re-render muammosi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 10</div></div>
+        <div class="day-body">
+          <div class="day-topic">RenderFragment, ChildContent, templated components, IDisposable</div>
+          <div class="day-tags">
+            <span class="dtag h">RenderFragment — ChildContent</span>
+            <span class="dtag h">RenderFragment&lt;T&gt; — typed template</span>
+            <span class="dtag h">Templated component pattern</span>
+            <span class="dtag h">@typeparam — generic component</span>
+            <span class="dtag h">IDisposable / IAsyncDisposable</span>
+            <span class="dtag">Dispose — event unsubscribe, timer stop</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Generic Table&lt;TItem&gt; component — RenderFragment columns, sort, pagination</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W3 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 3</span>
+      <div class="week-info">
+        <div class="week-title">Routing, Navigation, Layouts, Code-behind</div>
+        <div class="week-sub">@page, route constraints, NavigationManager, nested layouts</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 11</div></div>
+        <div class="day-body">
+          <div class="day-topic">Routing — @page, route parameters, constraints, catch-all</div>
+          <div class="day-tags">
+            <span class="dtag h">@page "/route"</span>
+            <span class="dtag h">Route parameters: @page "/user/{Id:int}"</span>
+            <span class="dtag h">Route constraints: int, bool, datetime, guid</span>
+            <span class="dtag h">Optional parameters: {Id?}</span>
+            <span class="dtag h">Catch-all: {*path}</span>
+            <span class="dtag">Multiple @page directives</span>
+            <span class="dtag">Router component — App.razor</span>
+            <span class="dtag h">NotFound template</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 12</div></div>
+        <div class="day-body">
+          <div class="day-topic">NavigationManager — navigate, URI, query string, history</div>
+          <div class="day-tags">
+            <span class="dtag h">NavigationManager.NavigateTo()</span>
+            <span class="dtag h">forceLoad parameter</span>
+            <span class="dtag h">NavigationManager.Uri</span>
+            <span class="dtag h">NavigationManager.ToAbsoluteUri()</span>
+            <span class="dtag h">QueryString parsing — NavigationManager.GetUriWithQueryParameters()</span>
+            <span class="dtag">LocationChanged event</span>
+            <span class="dtag h">RegisterLocationChangingHandler — navigation guard</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 13</div></div>
+        <div class="day-body">
+          <div class="day-topic">Layouts — MainLayout, LayoutComponentBase, nested layouts</div>
+          <div class="day-tags">
+            <span class="dtag h">LayoutComponentBase</span>
+            <span class="dtag h">@Body placeholder</span>
+            <span class="dtag h">@layout directive</span>
+            <span class="dtag h">Nested layouts</span>
+            <span class="dtag">_Imports.razor — default layout</span>
+            <span class="dtag">Sidebar layout pattern</span>
+            <span class="dtag">Auth layout — ikki xil layout</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 14</div></div>
+        <div class="day-body">
+          <div class="day-topic">Code-behind pattern — partial class, ComponentBase</div>
+          <div class="day-tags">
+            <span class="dtag h">partial class — .razor.cs</span>
+            <span class="dtag h">ComponentBase — base class</span>
+            <span class="dtag h">InvokeAsync() — thread-safe UI update</span>
+            <span class="dtag">@ref — component reference</span>
+            <span class="dtag h">ElementReference — DOM element ref</span>
+            <span class="dtag">FocusAsync(), ScrollIntoViewAsync()</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 15</div></div>
+        <div class="day-body">
+          <div class="day-topic">DI in Blazor — scoped lifetime, Transient xavfi, HttpClient</div>
+          <div class="day-tags">
+            <span class="dtag h">@inject — field injection</span>
+            <span class="dtag h">[Inject] — property injection code-behind'da</span>
+            <span class="dtag warn">Transient IDisposable — Blazor Server leak</span>
+            <span class="dtag h">Scoped — circuit lifetime (Server)</span>
+            <span class="dtag h">HttpClient — typed client pattern</span>
+            <span class="dtag">IHttpClientFactory in WASM</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Multi-page SPA — nested layouts, guard navigation, query string params, code-behind</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W4 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 4</span>
+      <div class="week-info">
+        <div class="week-title">Forms — EditForm, InputBase, Validation, File Upload</div>
+        <div class="week-sub">DataAnnotations, FluentValidation, custom inputs, IBrowserFile</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 16</div></div>
+        <div class="day-body">
+          <div class="day-topic">EditForm, EditContext, ValidationMessageStore</div>
+          <div class="day-tags">
+            <span class="dtag h">EditForm — Model, OnValidSubmit</span>
+            <span class="dtag h">EditContext — form state</span>
+            <span class="dtag h">ValidationMessageStore — custom errors</span>
+            <span class="dtag h">OnSubmit vs OnValidSubmit vs OnInvalidSubmit</span>
+            <span class="dtag">FieldCssClassProvider — CSS class</span>
+            <span class="dtag">EditContext.Validate() — manual trigger</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 17</div></div>
+        <div class="day-body">
+          <div class="day-topic">Barcha Input komponentlar — InputText, InputSelect, InputDate...</div>
+          <div class="day-tags">
+            <span class="dtag h">InputText, InputTextArea</span>
+            <span class="dtag h">InputNumber&lt;T&gt;</span>
+            <span class="dtag h">InputSelect&lt;T&gt;</span>
+            <span class="dtag h">InputDate&lt;T&gt;</span>
+            <span class="dtag h">InputCheckbox</span>
+            <span class="dtag">InputRadio, InputRadioGroup&lt;T&gt;</span>
+            <span class="dtag h">DataAnnotationsValidator</span>
+            <span class="dtag">ValidationSummary, ValidationMessage</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 18</div></div>
+        <div class="day-body">
+          <div class="day-topic">Custom InputBase&lt;T&gt; — o'z input komponentini yaratish</div>
+          <div class="day-tags">
+            <span class="dtag h">InputBase&lt;T&gt; extend</span>
+            <span class="dtag h">TryParseValueFromString() — override</span>
+            <span class="dtag h">CurrentValue, CurrentValueAsString</span>
+            <span class="dtag h">CssClass — validation state</span>
+            <span class="dtag">Custom: PhoneInput, CurrencyInput, TagInput</span>
+            <span class="dtag">EditContext integration</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 19</div></div>
+        <div class="day-body">
+          <div class="day-topic">FluentValidation + Blazor, async validation</div>
+          <div class="day-tags">
+            <span class="dtag h">FluentValidation + Blazor integration</span>
+            <span class="dtag h">Blazored.FluentValidation</span>
+            <span class="dtag">AbstractValidator&lt;T&gt;</span>
+            <span class="dtag h">Async validation — MustAsync</span>
+            <span class="dtag">Server-side validation errors — show in form</span>
+            <span class="dtag">Cross-field validation</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 20</div></div>
+        <div class="day-body">
+          <div class="day-topic">File upload — InputFile, IBrowserFile, chunk upload</div>
+          <div class="day-tags">
+            <span class="dtag h">InputFile component</span>
+            <span class="dtag h">IBrowserFile, IBrowserFileList</span>
+            <span class="dtag h">OpenReadStream() — streaming</span>
+            <span class="dtag h">maxAllowedSize parameter</span>
+            <span class="dtag">Multiple file upload</span>
+            <span class="dtag h">Chunk upload — katta fayllar</span>
+            <span class="dtag">Progress reporting</span>
+            <span class="dtag">Drag & drop file zone</span>
+          </div>
+          <div class="day-note project">🏆 1-oy yakuniy loyiha: HR form tizimi — barcha inputlar, custom inputs, FluentValidation, file upload, progress</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     2-OY: STATE, JS INTEROP, AUTH, SIGNALR
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m2" style="--pc:var(--c2);--pc-bg:var(--c2b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">2-OY · HAFTA 5–8 · 40 SOAT</div>
+      <div class="phase-title">State Management, JS Interop,<br>Authentication &amp; Real-time</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Production Blazor ilovasining murakkab qismlari</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">State container</span>
+        <span class="chip hot">Fluxor (Redux)</span>
+        <span class="chip hot">IJSRuntime</span>
+        <span class="chip hot">IJSObjectReference</span>
+        <span class="chip hot">JS module import</span>
+        <span class="chip hot">DotNetObjectReference</span>
+        <span class="chip hot">AuthenticationStateProvider</span>
+        <span class="chip hot">JWT + Cookie auth</span>
+        <span class="chip hot">Keycloak</span>
+        <span class="chip hot">Policy-based auth</span>
+        <span class="chip hot">SignalR Hub</span>
+        <span class="chip hot">IAsyncEnumerable streaming</span>
+        <span class="chip">localStorage</span>
+        <span class="chip">sessionStorage</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">Global state, JS bilan chuqur integratsiya, xavfsizlik va real-time funksionallikni professional darajada egallash.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Real-time, authenticated, state-managed Blazor ilovasi.</div>
+    </div>
+  </div>
+
+  <!-- W5 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 5</span>
+      <div class="week-info">
+        <div class="week-title">State Management — Container, Fluxor, localStorage</div>
+        <div class="week-sub">State container pattern, Redux-like Fluxor, browser storage</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 21</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor'da state muammolari — nima uchun alohida yondashuv kerak</div>
+          <div class="day-tags">
+            <span class="dtag h">Component state — lokal, faqat o'zida</span>
+            <span class="dtag h">Parent-child — Parameter + EventCallback</span>
+            <span class="dtag warn">Sibling components — muammo</span>
+            <span class="dtag h">Cascading — drilling muammosi</span>
+            <span class="dtag h">State container — service sifatida</span>
+            <span class="dtag">OnChange event — notify components</span>
+          </div>
+          <div class="day-note">📝 Shopping cart: 3 xil component'dan o'zgartirish — state muammosini ko'rsatish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 22</div></div>
+        <div class="day-body">
+          <div class="day-topic">State Container pattern — professional implementatsiya</div>
+          <div class="day-tags">
+            <span class="dtag h">AppState class — Scoped service</span>
+            <span class="dtag h">Action&lt;T&gt; OnChange event</span>
+            <span class="dtag h">IDisposable — unsubscribe</span>
+            <span class="dtag h">StateHasChanged() — notify component</span>
+            <span class="dtag">Thread-safe state — InvokeAsync</span>
+            <span class="dtag">Immutable state — best practice</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 23</div></div>
+        <div class="day-body">
+          <div class="day-topic">Fluxor — Redux pattern Blazor'da</div>
+          <div class="day-tags">
+            <span class="dtag h">Fluxor library</span>
+            <span class="dtag h">IState&lt;TState&gt; — state'ni o'qish</span>
+            <span class="dtag h">IAction — action dispatch</span>
+            <span class="dtag h">Reducers — pure functions</span>
+            <span class="dtag h">Effects — async side effects</span>
+            <span class="dtag">Redux DevTools integration</span>
+            <span class="dtag warn">Qachon Fluxor kerak, qachon emas?</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 24</div></div>
+        <div class="day-body">
+          <div class="day-topic">Browser Storage — localStorage, sessionStorage, protected storage</div>
+          <div class="day-tags">
+            <span class="dtag h">Blazored.LocalStorage</span>
+            <span class="dtag h">Blazored.SessionStorage</span>
+            <span class="dtag h">ProtectedLocalStorage — encrypted (Server)</span>
+            <span class="dtag">GetItemAsync, SetItemAsync, RemoveItemAsync</span>
+            <span class="dtag h">Storage event — tab sync</span>
+            <span class="dtag warn">WASM'da prerendering — storage qachon ishlaydi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 25</div></div>
+        <div class="day-body">
+          <div class="day-topic">Virtualize component — katta listlar uchun</div>
+          <div class="day-tags">
+            <span class="dtag h">Virtualize&lt;TItem&gt;</span>
+            <span class="dtag h">ItemsProvider — async loading</span>
+            <span class="dtag h">Placeholder template</span>
+            <span class="dtag">OverscanCount</span>
+            <span class="dtag h">ItemSize — fixed height</span>
+            <span class="dtag warn">Variable height — qiyinroq</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: E-commerce store — Fluxor cart state, localStorage persist, Virtualize 10000 product list</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W6 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 6</span>
+      <div class="week-info">
+        <div class="week-title">JS Interop — IJSRuntime, Module, DotNetObjectReference</div>
+        <div class="week-sub">JS chaqirish, JS'dan C# chaqirish, dispose, WASM direct</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 26</div></div>
+        <div class="day-body">
+          <div class="day-topic">IJSRuntime — InvokeAsync, InvokeVoidAsync</div>
+          <div class="day-tags">
+            <span class="dtag h">IJSRuntime — inject</span>
+            <span class="dtag h">InvokeAsync&lt;T&gt;("functionName", args)</span>
+            <span class="dtag h">InvokeVoidAsync("functionName")</span>
+            <span class="dtag">JSON serialization — args</span>
+            <span class="dtag h">CancellationToken support</span>
+            <span class="dtag warn">OnAfterRenderAsync'da ishlatish — DOM tayyor</span>
+            <span class="dtag">window, document — global functions</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 27</div></div>
+        <div class="day-body">
+          <div class="day-topic">JS Module import — IJSObjectReference, lazy loading</div>
+          <div class="day-tags">
+            <span class="dtag h">InvokeAsync&lt;IJSObjectReference&gt;("import", "./module.js")</span>
+            <span class="dtag h">IJSObjectReference — module instance</span>
+            <span class="dtag h">module.InvokeAsync("functionName")</span>
+            <span class="dtag h">IAsyncDisposable — module dispose</span>
+            <span class="dtag">Collocated JS — Component.razor.js</span>
+            <span class="dtag h">Lazy JS loading — performance</span>
+          </div>
+          <div class="day-note">📝 Chart.js'ni Blazor'ga collocated JS bilan integratsiya qilish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 28</div></div>
+        <div class="day-body">
+          <div class="day-topic">JS → C# chaqirish — DotNetObjectReference, [JSInvokable]</div>
+          <div class="day-tags">
+            <span class="dtag h">DotNetObjectReference.Create(this)</span>
+            <span class="dtag h">[JSInvokable] attribute</span>
+            <span class="dtag h">dotnetObj.invokeMethodAsync("MethodName")</span>
+            <span class="dtag h">Static [JSInvokable] — DotNet.invokeMethodAsync</span>
+            <span class="dtag warn">DotNetObjectReference — dispose qilish shart</span>
+            <span class="dtag">Memory leak — undisposed references</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 29</div></div>
+        <div class="day-body">
+          <div class="day-topic">Real use cases — clipboard, geolocation, notifications, IndexedDB</div>
+          <div class="day-tags">
+            <span class="dtag h">Clipboard API — copy/paste</span>
+            <span class="dtag h">Geolocation API</span>
+            <span class="dtag h">Notification API — push notifications</span>
+            <span class="dtag">ResizeObserver — element resize</span>
+            <span class="dtag h">IntersectionObserver — lazy load</span>
+            <span class="dtag">IndexedDB — Blazor.IndexedDB</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 30</div></div>
+        <div class="day-body">
+          <div class="day-topic">WASM-specific — JSImport/JSExport, direct DOM, threads</div>
+          <div class="day-tags">
+            <span class="dtag h">[JSImport] — WASM direct import (.NET 7+)</span>
+            <span class="dtag h">[JSExport] — C# → JS export</span>
+            <span class="dtag warn">IJSRuntime vs JSImport — performance farqi</span>
+            <span class="dtag h">WASM threads — SharedArrayBuffer</span>
+            <span class="dtag">Emscripten bindings</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Rich text editor — JS Interop bilan Quill.js, toolbar commands C#'dan, content save</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W7 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 7</span>
+      <div class="week-info">
+        <div class="week-title">Authentication — AuthStateProvider, JWT, Cookie, Keycloak</div>
+        <div class="week-sub">AuthorizeView, Policy, Role, custom auth state provider</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 31</div></div>
+        <div class="day-body">
+          <div class="day-topic">AuthenticationStateProvider — Blazor auth tizimi asosi</div>
+          <div class="day-tags">
+            <span class="dtag h">AuthenticationStateProvider</span>
+            <span class="dtag h">GetAuthenticationStateAsync()</span>
+            <span class="dtag h">NotifyAuthenticationStateChanged()</span>
+            <span class="dtag h">ClaimsPrincipal — user claims</span>
+            <span class="dtag">CascadingAuthenticationState</span>
+            <span class="dtag h">Task&lt;AuthenticationState&gt; — cascade</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 32</div></div>
+        <div class="day-body">
+          <div class="day-topic">AuthorizeView, [Authorize], AuthorizeRouteView</div>
+          <div class="day-tags">
+            <span class="dtag h">AuthorizeView — Authorized, NotAuthorized, Authorizing</span>
+            <span class="dtag h">[Authorize] — page level</span>
+            <span class="dtag h">[Authorize(Roles = "Admin")]</span>
+            <span class="dtag h">[Authorize(Policy = "MinAge")]</span>
+            <span class="dtag h">AuthorizeRouteView — router level</span>
+            <span class="dtag">context.User — ClaimsPrincipal</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 33</div></div>
+        <div class="day-body">
+          <div class="day-topic">JWT auth — WASM'da token saqlash va refresh</div>
+          <div class="day-tags">
+            <span class="dtag h">Custom AuthStateProvider — JWT</span>
+            <span class="dtag h">JWT parse — Claims extraction</span>
+            <span class="dtag h">localStorage — token saqlash</span>
+            <span class="dtag warn">localStorage security — XSS xavfi</span>
+            <span class="dtag h">Refresh token — silent refresh</span>
+            <span class="dtag">HttpClient — Authorization header</span>
+            <span class="dtag">DelegatingHandler — token attach</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 34</div></div>
+        <div class="day-body">
+          <div class="day-topic">Cookie auth (Blazor Server), Keycloak OIDC</div>
+          <div class="day-tags">
+            <span class="dtag h">Cookie auth — Blazor Server uchun xavfsiz</span>
+            <span class="dtag h">HttpContext — Blazor Server'da</span>
+            <span class="dtag h">Keycloak + OIDC — OpenIdConnect</span>
+            <span class="dtag h">Microsoft.Identity.Web</span>
+            <span class="dtag">Azure AD / Entra ID</span>
+            <span class="dtag">External provider — Google, GitHub</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 35</div></div>
+        <div class="day-body">
+          <div class="day-topic">Policy-based auth, IAuthorizationService, Resource-based auth</div>
+          <div class="day-tags">
+            <span class="dtag h">IAuthorizationService.AuthorizeAsync()</span>
+            <span class="dtag h">AuthorizationPolicy — custom</span>
+            <span class="dtag h">IAuthorizationRequirement</span>
+            <span class="dtag h">IAuthorizationHandler</span>
+            <span class="dtag">Resource-based authorization</span>
+            <span class="dtag">Permission-based auth pattern</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Admin panel — JWT auth, role-based pages, resource auth, Keycloak login</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W8 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 8</span>
+      <div class="week-info">
+        <div class="week-title">SignalR Real-time, WebSockets, Streaming</div>
+        <div class="week-sub">HubConnection, groups, IAsyncEnumerable, Server-Sent Events</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 36</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor Server + SignalR — circuit vs custom hub</div>
+          <div class="day-tags">
+            <span class="dtag h">Blazor Server — o'zi SignalR ustida ishlaydi</span>
+            <span class="dtag h">Custom Hub — alohida real-time channel</span>
+            <span class="dtag h">HubConnectionBuilder — WASM'da</span>
+            <span class="dtag">Hub.Clients.All, Caller, Others</span>
+            <span class="dtag h">Groups — room pattern</span>
+            <span class="dtag">Hub authentication — JWT</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 37</div></div>
+        <div class="day-body">
+          <div class="day-topic">HubConnection — connect, reconnect, dispose</div>
+          <div class="day-tags">
+            <span class="dtag h">HubConnectionBuilder.WithUrl()</span>
+            <span class="dtag h">WithAutomaticReconnect()</span>
+            <span class="dtag h">On&lt;T&gt;("Method", handler)</span>
+            <span class="dtag h">InvokeAsync("Method", args)</span>
+            <span class="dtag h">State — Connected, Reconnecting, Disconnected</span>
+            <span class="dtag">DisposeAsync — cleanup</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 38</div></div>
+        <div class="day-body">
+          <div class="day-topic">IAsyncEnumerable streaming — server → client</div>
+          <div class="day-tags">
+            <span class="dtag h">Hub method — IAsyncEnumerable&lt;T&gt; return</span>
+            <span class="dtag h">StreamAsync() — client side</span>
+            <span class="dtag h">await foreach — consume stream</span>
+            <span class="dtag">CancellationToken — stop stream</span>
+            <span class="dtag h">Client → Server streaming</span>
+            <span class="dtag">ChannelReader&lt;T&gt; — backpressure</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 39</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor Server — InvokeAsync, StateHasChanged thread safety</div>
+          <div class="day-tags">
+            <span class="dtag h">InvokeAsync(StateHasChanged) — thread-safe</span>
+            <span class="dtag warn">StateHasChanged() — faqat UI thread'da</span>
+            <span class="dtag h">Timer + InvokeAsync pattern</span>
+            <span class="dtag">Background service → circuit update</span>
+            <span class="dtag h">IHubContext&lt;T&gt; — server'dan push</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 40</div></div>
+        <div class="day-body">
+          <div class="day-topic">2-oy yakuniy loyiha taqdimoti</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 2-oy yakuniy loyiha: Real-time dashboard — Fluxor state, JWT auth, SignalR live data stream, IAsyncEnumerable chart update, localStorage persist</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     3-OY: ADVANCED, PERFORMANCE, HYBRID, DEPLOY
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m3" style="--pc:var(--c3);--pc-bg:var(--c3b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">3-OY · HAFTA 9–12 · 40 SOAT</div>
+      <div class="phase-title">Blazor United, WASM Performance,<br>Hybrid &amp; Production Deploy</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Enterprise Blazor ilovasini yaratish va deploy qilish</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">Blazor United (.NET 8)</span>
+        <span class="chip hot">SSR render mode</span>
+        <span class="chip hot">Interactive Server</span>
+        <span class="chip hot">Interactive WASM</span>
+        <span class="chip hot">Auto render mode</span>
+        <span class="chip hot">AOT compilation</span>
+        <span class="chip hot">Bundle trimming</span>
+        <span class="chip hot">Lazy assembly loading</span>
+        <span class="chip hot">Blazor Hybrid</span>
+        <span class="chip hot">MAUI Blazor</span>
+        <span class="chip hot">PWA</span>
+        <span class="chip hot">bUnit testing</span>
+        <span class="chip hot">Docker deploy</span>
+        <span class="chip">Azure Static Web Apps</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">Blazor'ning eng zamonaviy imkoniyatlarini egallash. Performance muammolarini hal qilish. Production'ga tayyor ilova yaratish.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Cross-platform, high-performance Blazor ilovasi — web, desktop, mobile.</div>
+    </div>
+  </div>
+
+  <!-- W9 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 9</span>
+      <div class="week-info">
+        <div class="week-title">Blazor United (.NET 8) — Render Modes to'liq</div>
+        <div class="week-sub">SSR, Interactive Server, Interactive WASM, Auto — qachon nima?</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 41</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor United arxitekturasi — unified hosting model</div>
+          <div class="day-tags">
+            <span class="dtag h">.NET 8 Blazor Web App — yangi template</span>
+            <span class="dtag h">Per-page / Per-component render mode</span>
+            <span class="dtag h">Static SSR — default</span>
+            <span class="dtag h">Enhanced navigation — SPA feel</span>
+            <span class="dtag">Streaming rendering</span>
+            <span class="dtag h">Form POST — SSR'da ishlaydigan forms</span>
+          </div>
+          <div class="day-note">📝 .NET 8 oldingi Blazor'dan qanday farq qiladi — migration guide</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 42</div></div>
+        <div class="day-body">
+          <div class="day-topic">@rendermode — InteractiveServer, InteractiveWebAssembly, InteractiveAuto</div>
+          <div class="day-tags">
+            <span class="dtag h">@rendermode InteractiveServer</span>
+            <span class="dtag h">@rendermode InteractiveWebAssembly</span>
+            <span class="dtag h">@rendermode InteractiveAuto</span>
+            <span class="dtag h">RenderModeAttribute — page level</span>
+            <span class="dtag">Global render mode — App.razor</span>
+            <span class="dtag warn">Prerendering — OnInitializedAsync 2 marta</span>
+            <span class="dtag">DisablePrerendering — qachon kerak</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 43</div></div>
+        <div class="day-body">
+          <div class="day-topic">SSR va Streaming — server-side forms, antiforgery</div>
+          <div class="day-tags">
+            <span class="dtag h">Static SSR — pure HTML, no SignalR</span>
+            <span class="dtag h">Enhanced form POST — [SupplyParameterFromForm]</span>
+            <span class="dtag h">AntiforgeryToken — SSR forms</span>
+            <span class="dtag h">Streaming rendering — defer heavy content</span>
+            <span class="dtag">Suspense pattern — loading state</span>
+            <span class="dtag">PersistentComponentState — prerender data</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 44</div></div>
+        <div class="day-body">
+          <div class="day-topic">InteractiveAuto — Server'dan WASM ga seamless switch</div>
+          <div class="day-tags">
+            <span class="dtag h">Auto mode — birinchi Server, keyin WASM</span>
+            <span class="dtag h">WASM cache — keyingi yuklash</span>
+            <span class="dtag warn">State loss — Server → WASM switch</span>
+            <span class="dtag h">PersistentComponentState — state uzatish</span>
+            <span class="dtag">Shared project — Server va WASM uchun umumiy kod</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 45</div></div>
+        <div class="day-body">
+          <div class="day-topic">Qachon qaysi render mode — arxitektura qarorlari</div>
+          <div class="day-tags">
+            <span class="dtag h">SSR — public pages, SEO muhim</span>
+            <span class="dtag h">Server — real-time, kichik load size</span>
+            <span class="dtag h">WASM — offline, heavy client logic</span>
+            <span class="dtag h">Auto — best of both worlds</span>
+            <span class="dtag warn">Har bir render mode'ning kamchiliklari</span>
+            <span class="dtag">Hybrid approach — mix render modes</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Unified Blazor app — landing SSR, dashboard Interactive Server, calculator WASM, Auto mode</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W10 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 10</span>
+      <div class="week-info">
+        <div class="week-title">Performance — AOT, Trimming, Lazy Loading, Profiling</div>
+        <div class="week-sub">WASM bundle size, startup time, render optimization</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 46</div></div>
+        <div class="day-body">
+          <div class="day-topic">WASM AOT compilation — 3x tezroq runtime</div>
+          <div class="day-tags">
+            <span class="dtag h">AOT (Ahead-of-Time) compilation</span>
+            <span class="dtag h">&lt;RunAOTCompilation&gt;true&lt;/RunAOTCompilation&gt;</span>
+            <span class="dtag warn">Bundle size — AOT bilan kattalashadi</span>
+            <span class="dtag h">Runtime performance vs load time tradeoff</span>
+            <span class="dtag">Qachon AOT kerak — CPU-intensive apps</span>
+            <span class="dtag">BenchmarkDotNet WASM'da</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 47</div></div>
+        <div class="day-body">
+          <div class="day-topic">IL Trimming, unused assembly removal, bundle size</div>
+          <div class="day-tags">
+            <span class="dtag h">PublishTrimmed=true</span>
+            <span class="dtag h">TrimMode — full, partial, link</span>
+            <span class="dtag warn">Reflection + Trimming — muammo</span>
+            <span class="dtag h">[DynamicallyAccessedMembers] — trim-safe</span>
+            <span class="dtag">Blazor Linker config</span>
+            <span class="dtag h">Bundle analyzer — Blazor WebAssembly Profiler</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 48</div></div>
+        <div class="day-body">
+          <div class="day-topic">Lazy assembly loading — on-demand yuklash</div>
+          <div class="day-tags">
+            <span class="dtag h">LazyLoadedAssemblies — csproj</span>
+            <span class="dtag h">OnNavigateAsync — router callback</span>
+            <span class="dtag h">LazyAssemblyLoader service</span>
+            <span class="dtag">Route-based lazy loading</span>
+            <span class="dtag h">Loading indicator — while loading</span>
+            <span class="dtag warn">Lazy load + auth — tartib muhim</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 49</div></div>
+        <div class="day-body">
+          <div class="day-topic">Render optimization — ShouldRender, @key, ChangeDetection</div>
+          <div class="day-tags">
+            <span class="dtag h">ShouldRender() — render bloklash</span>
+            <span class="dtag h">@key — list item identity</span>
+            <span class="dtag warn">@key yo'q — DOM reuse xatosi</span>
+            <span class="dtag h">StateHasChanged() — manual trigger</span>
+            <span class="dtag">Re-render chain — parent → children</span>
+            <span class="dtag h">Virtualize — 10k+ items</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 50</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor profiling — browser tools, dotnet-trace, diagnostics</div>
+          <div class="day-tags">
+            <span class="dtag h">Chrome DevTools — Performance tab</span>
+            <span class="dtag h">WASM profiling — browser sampling</span>
+            <span class="dtag">dotnet-trace — WASM ETW</span>
+            <span class="dtag h">Blazor Server circuit diagnostics</span>
+            <span class="dtag">Application Insights — Blazor</span>
+            <span class="dtag">Lighthouse score — WASM app</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: WASM app optimize qilish — before/after benchmark, AOT, trimming, lazy load</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W11 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 11</span>
+      <div class="week-info">
+        <div class="week-title">Blazor Hybrid (MAUI), PWA, Custom Renderer</div>
+        <div class="week-sub">Desktop + Mobile Blazor, service worker, manifest</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 51</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor Hybrid — nima, qanday ishlaydi, WebView2</div>
+          <div class="day-tags">
+            <span class="dtag h">Blazor Hybrid — native app + Blazor UI</span>
+            <span class="dtag h">BlazorWebView component</span>
+            <span class="dtag h">WebView2 — Chromium embedded</span>
+            <span class="dtag h">Native API access — kamera, GPS, sensor</span>
+            <span class="dtag">Shared codebase — Web + Desktop + Mobile</span>
+            <span class="dtag warn">Hybrid vs WASM — farqi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 52</div></div>
+        <div class="day-body">
+          <div class="day-topic">MAUI Blazor — Android, iOS, Windows, macOS</div>
+          <div class="day-tags">
+            <span class="dtag h">MAUI Blazor project template</span>
+            <span class="dtag h">MainPage — BlazorWebView</span>
+            <span class="dtag h">MauiProgram.cs — DI setup</span>
+            <span class="dtag h">Platform-specific code — #if ANDROID</span>
+            <span class="dtag">Device API — DeviceInfo, Accelerometer</span>
+            <span class="dtag h">Publish — Android APK, iOS IPA</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 53</div></div>
+        <div class="day-body">
+          <div class="day-topic">Shared project — Web va MAUI uchun umumiy kod</div>
+          <div class="day-tags">
+            <span class="dtag h">Razor Class Library — shared components</span>
+            <span class="dtag h">Shared services — interface</span>
+            <span class="dtag h">Platform implementation — DI override</span>
+            <span class="dtag">IFilePickerService — platform specific</span>
+            <span class="dtag">Abstract platform services</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 54</div></div>
+        <div class="day-body">
+          <div class="day-topic">PWA — service worker, offline, install prompt</div>
+          <div class="day-tags">
+            <span class="dtag h">PWA template — Blazor WASM</span>
+            <span class="dtag h">service-worker.js</span>
+            <span class="dtag h">service-worker.published.js — offline cache</span>
+            <span class="dtag h">manifest.webmanifest — app metadata</span>
+            <span class="dtag h">Install prompt — beforeinstallprompt</span>
+            <span class="dtag">Push notifications — PWA</span>
+            <span class="dtag">Background sync</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 55</div></div>
+        <div class="day-body">
+          <div class="day-topic">Testing — bUnit, xUnit, component testing</div>
+          <div class="day-tags">
+            <span class="dtag h">bUnit — Blazor unit testing</span>
+            <span class="dtag h">RenderComponent&lt;T&gt;</span>
+            <span class="dtag h">Find(), FindAll() — DOM query</span>
+            <span class="dtag h">Click(), Input() — simulate events</span>
+            <span class="dtag h">Mock services — DI in tests</span>
+            <span class="dtag">Snapshot testing</span>
+            <span class="dtag">WaitForAssertion — async tests</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: MAUI Blazor app — kamera, GPS, offline PWA, shared components</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W12 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 12</span>
+      <div class="week-info">
+        <div class="week-title">🏆 YAKUNIY HAFTA — CI/CD, Docker, Deploy, Graduation</div>
+        <div class="week-sub">GitHub Actions, Azure, Docker, Nginx, yakuniy loyiha taqdimoti</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 56</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor WASM deploy — static hosting, base href, 404 fix</div>
+          <div class="day-tags">
+            <span class="dtag h">dotnet publish — wwwroot output</span>
+            <span class="dtag h">&lt;base href&gt; — subdirectory deploy</span>
+            <span class="dtag h">404 → index.html redirect — Nginx, Apache</span>
+            <span class="dtag h">GitHub Pages deploy</span>
+            <span class="dtag h">Azure Static Web Apps</span>
+            <span class="dtag">Netlify, Vercel — static WASM</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 57</div></div>
+        <div class="day-body">
+          <div class="day-topic">Blazor Server deploy — Docker, Nginx reverse proxy</div>
+          <div class="day-tags">
+            <span class="dtag h">Dockerfile — multi-stage</span>
+            <span class="dtag h">docker-compose — API + Blazor Server</span>
+            <span class="dtag h">Nginx — reverse proxy, WebSocket support</span>
+            <span class="dtag warn">SignalR — Nginx config (proxy_read_timeout)</span>
+            <span class="dtag h">SSL — Let's Encrypt</span>
+            <span class="dtag">Health checks</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 58</div></div>
+        <div class="day-body">
+          <div class="day-topic">GitHub Actions — CI/CD pipeline Blazor uchun</div>
+          <div class="day-tags">
+            <span class="dtag h">Build + Test + Publish pipeline</span>
+            <span class="dtag h">bUnit tests — CI'da</span>
+            <span class="dtag h">WASM → GitHub Pages auto-deploy</span>
+            <span class="dtag">Server → Docker Hub push</span>
+            <span class="dtag h">Environment secrets</span>
+            <span class="dtag">Matrix testing — .NET versions</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 59</div></div>
+        <div class="day-body">
+          <div class="day-topic">Localization, Error handling, Logging, SEO</div>
+          <div class="day-tags">
+            <span class="dtag h">IStringLocalizer&lt;T&gt;</span>
+            <span class="dtag h">Error boundaries — ErrorBoundary component</span>
+            <span class="dtag h">ILogger in Blazor</span>
+            <span class="dtag">Application Insights</span>
+            <span class="dtag h">SEO — SSR + meta tags</span>
+            <span class="dtag">HeadContent, PageTitle components</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 60</div></div>
+        <div class="day-body">
+          <div class="day-topic">🎓 YAKUNIY TAQDIMOT — Sertifikat marosimi</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 TABRIKLAYMIZ! 60 kun · 120 soat · Blazor PRO! Yakuniy loyiha: Marketplace — Blazor United (.NET 8), SSR landing, Interactive Server dashboard, WASM checkout, Fluxor cart, JWT auth, SignalR notifications, PWA, Docker deploy, bUnit tests, GitHub Actions CI/CD. Siz endi Blazor Senior Developer siz!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script src="blazor.js"></script>
+</body>
+</html>
